@@ -1,7 +1,7 @@
 Adobe &plug-ins for Adobe
-After Effects 2027.0.0
+After Effects 2027.0.1
 Audiosoftware & plug-ins
-Audition 2027.0.0
+Audition 2027.0.1
 Autocroma bundle 2026.8 CE
 Avid &plug-ins for Avid
 BAO plugins bundle 2025.5 CE
@@ -63,7 +63,7 @@ Imagenomic Video Plugin Suite AEPP build 1007 CE
 Internalreleases for V.R crew(password protected)
 Koji Color Advance v1.0.0.8 CE
 Maxon Red Giant 2027.0.0
-Media Encoder 2027.0.0
+Media Encoder 2027.0.1
 Mettle Plugins Bundle 2024.2 CE
 Minnetonka SurCode Dolby Digital Plus 5.1 Encoder v1.0.1.63 CE
 Motion Boutique Newton v3.0 CE
@@ -83,7 +83,7 @@ Pixelan Masters Bundle 2015 CE
 Pixelan SpiceMaster PRO v2.5.4
 Pixelan SpiceMaster PRO v2.5.5
 PowerProduction Software Martini QuickShot 3 CE
-Premiere 2027.0.0
+Premiere 2027.0.1
 ProductionCrate LaForge Suite v1.6.14 CE
 RE:VisionFX Color Genius Plus v25.11 CE
 RE:VisionFX Effections Plus v26.08 CE
